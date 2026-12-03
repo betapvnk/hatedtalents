@@ -166,6 +166,30 @@
     .music-links a:hover {
       background: linear-gradient(90deg, var(--cyan), #0088aa);
     }
+    .apps-box {
+      border: 1px solid var(--magenta);
+      background: rgba(255,0,170,0.05);
+      box-shadow: 0 0 20px rgba(255,0,170,0.15);
+      text-align: center;
+    }
+    .apps-box h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: var(--magenta);
+      margin-bottom: 0.5rem;
+    }
+    .shards-list {
+      list-style: none;
+    }
+    .shards-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid #222;
+    }
+    .shards-list li:last-child { border-bottom: none; }
+    .symbol {
+      color: var(--cyan);
+      font-weight: bold;
+      margin-right: 0.5rem;
+    }
     footer {
       text-align: center;
       padding: 3rem 1rem;
@@ -186,6 +210,7 @@
       <a href="#music">Music</a>
       <a href="#lore">Lore</a>
       <a href="#art">Art</a>
+      <a href="#apps">Apps</a>
       <a href="#shop">Shop</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -264,6 +289,32 @@
         <h3>Decoder Cover</h3>
         <p>Organic architecture. The red eye that never blinks. The face of the album.</p>
       </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2>APPS</h2>
+    <div class="grid">
+      <div class="card apps-box">
+        <h3>DECODER APP</h3>
+        <p>Coming Soon</p>
+        <p style="margin-top: 0.8rem; color: var(--cyan);">CRT-style cyberdeck. Oracle. Fragments. Terminal. The pocket knife.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shards">
+    <h2>FRAGMENTS CORE SHARDS</h2>
+    <div class="card">
+      <p>Guide to the residual symbols. The ones that stay after the cut.</p>
+      <ul class="shards-list" style="margin-top: 1.2rem;">
+        <li><span class="symbol">◆</span> Residual — what remains when the signal is cut</li>
+        <li><span class="symbol">○</span> Fragment — a piece that still holds the hum</li>
+        <li><span class="symbol">△</span> Shard — sharp edge of the old mirror</li>
+        <li><span class="symbol">★</span> Wire — the current that never fully dies</li>
+        <li><span class="symbol">✶</span> Core — the center that refuses to power down</li>
+      </ul>
+      <p style="margin-top: 1rem; color: #888;">More symbols will surface as the Decoder opens.</p>
     </div>
   </section>
 
